@@ -1,0 +1,33 @@
+# DecodeLabs Project 1
+
+print(" AI Chatbot Started!")
+print("Type 'bye' to exit.\n")
+
+responses = {
+    "hello": "Hi there !",
+    "hi": "Hello! How can I help you ?",
+    "how are you": "I'm doing great! Thanks for asking.",
+    "your name": "I am a Rule-Based AI Chatbot.",
+    "help": "I can respond to greetings, tell my name, and chat with you.",
+    "thank you": "You're welcome ! Have a nice day !",
+    "thanks": "Your welcome ! Happy to help!",
+    "good morning": "Good Morning !",
+    "good night": "Good Night ! Sweet dreams",
+    "python": "Python is a popular programming language.",
+    "ai": "Artificial Intelligence enables machines to think humanly and respond humanly.",
+    "good": "nice" 
+}
+
+while True:
+    user = input("You:  ").lower().strip()
+
+    if user in ["bye", "exit", "quit"]:
+        print("Bot: Goodbye ! Have a great day !")
+        break
+
+    response = responses.get(
+        user,
+        "Sorry, I don't understand that."
+    )
+
+    print("Bot: ", response)
